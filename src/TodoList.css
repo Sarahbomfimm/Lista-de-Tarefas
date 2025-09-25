@@ -160,9 +160,6 @@ button.deleteAll:hover {
     max-width: 100%;
 }
 
-
-
-/*novas alteraçoes*/
 @keyframes fadeIn {
   from {
     opacity: 0;
@@ -224,7 +221,6 @@ button.deleteAll:hover {
   opacity: 20%;
 }
 
-/*manter*/
 @media screen and (max-width: 900px) {
     form {
         width: 100%;
